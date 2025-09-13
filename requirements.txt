@@ -1,0 +1,12 @@
+# requirements for creating a mcp server and sql agent
+pandas
+numpy
+fastmcp
+fastapi
+uvicorn
+python-dotenv
+sqlalchemy
+langchain_community
+langchain
+langchain_openai
+langgraph

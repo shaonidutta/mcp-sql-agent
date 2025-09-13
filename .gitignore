@@ -1,0 +1,4 @@
+venv
+.env
+database.sqlite
+question.md
